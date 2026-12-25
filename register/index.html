@@ -7,37 +7,38 @@
 <meta name="description" content="Register for live online interactive group classes in Spanish, French, or ESL at Tongues Academy. 8-week course, $200 flat. Ages 5 and up.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--orange:#ff7a1a;--orange-dark:#e56b00;--yellow:#ffc531;--green:#00c853;--blue:#00a8e8;--purple:#7c4dff;--pink:#ff4081;--dark:#14100d;--cream:#fff8f0;--cream-2:#fff1de;--brown:#4a2c14;--muted:#6b5a4a;--white:#ffffff;--card:#ffffff;--line:#f0e3d3;--radius:18px;--shadow:0 10px 30px rgba(74,44,20,.12)}
+:root{--bg:#ffffff;--hero-bg:#fdf1e3;--tint:#fff8f0;--ink:#171310;--orange:#e07f00;--orange-deep:#c96a00;--gold:#f5a623;--sun:#ffc531;--coral:#ff6b4a;--teal:#0d9488;--sky:#0284c7;--green:#1d9e57;--card:#ffffff;--header-bg:rgba(255,255,255,.96);--footer-bg:#14100d;--footer-ink:#f5efe8;--line:#f0e3d3;--muted:#6b5a4a;--radius:26px;--shadow:0 10px 30px rgba(23,19,16,.10)}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
-h1,h2,h3,.logo-text{font-family:'Fredoka','Nunito',sans-serif}
-header{background:var(--white);box-shadow:0 2px 18px rgba(74,44,20,.08);position:sticky;top:0;z-index:100}
-.header-wrap{max-width:1200px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo-text{font-size:1.5rem;font-weight:700;color:var(--orange)}
-.nav{display:flex;gap:26px;flex-wrap:wrap}
-.nav a{color:var(--brown);text-decoration:none;font-weight:700;font-size:.98rem}
-.nav a:hover{color:var(--orange)}
-.header-actions{display:flex;gap:10px;align-items:center}
-.login-btn{color:var(--brown);text-decoration:none;font-weight:700;padding:9px 14px}
-.register-btn{background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:10px 20px;border-radius:999px}
-.register-btn:hover{background:var(--orange-dark)}
+body{font-family:'Nunito Sans',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Poppins','Nunito Sans',sans-serif}
+.site-header{background:var(--header-bg);box-shadow:0 2px 18px rgba(23,19,16,.08);position:sticky;top:0;z-index:100}
+.site-header-in{max-width:1200px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-name{font-family:'Poppins',sans-serif;font-size:1.4rem;font-weight:800;line-height:1.1;display:block}
+.brand-sub{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-weight:700;display:block}
+.site-nav{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.nav-link{color:var(--ink);text-decoration:none;font-weight:700;font-size:.98rem}
+.nav-link:hover{color:var(--orange)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:10px 20px}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-deep)}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-sm{padding:9px 16px;font-size:.92rem}
 main{max-width:1000px;margin:0 auto;padding:44px 22px 70px}
-.hero{text-align:center;margin-bottom:34px}
-.hero h1{font-size:2.6rem;line-height:1.15;color:var(--brown);margin-bottom:12px}
-.hero .motto{font-family:'Fredoka',sans-serif;font-size:1.25rem;color:var(--orange);font-weight:600;margin-bottom:14px}
+.hero{text-align:center;margin-bottom:34px;background:var(--hero-bg);border-radius:var(--radius);padding:36px 24px}
+.hero h1{font-size:2.6rem;line-height:1.15;margin-bottom:12px}
+.hero .motto{font-family:'Poppins',sans-serif;font-size:1.25rem;color:var(--orange);font-weight:700;margin-bottom:14px}
 .hero p{color:var(--muted);max-width:720px;margin:0 auto}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;margin-bottom:28px}
 .card h2{font-size:1.6rem;margin-bottom:14px}
 .summary-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
 .summary-list li{padding-left:26px;position:relative}
 .summary-list li::before{content:"\2713";position:absolute;left:0;color:var(--green);font-weight:800}
-.summary-list strong{color:var(--brown)}
 .price{font-size:1.25rem;font-weight:800;color:var(--orange)}
 .steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.steps li{counter-increment:step;background:var(--cream-2);border-radius:14px;padding:18px}
+.steps li{counter-increment:step;background:var(--tint);border-radius:14px;padding:18px}
 .steps li::before{content:counter(step);display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;margin-bottom:10px}
 .steps a{color:var(--orange);font-weight:800}
 .form-frame{width:100%;height:1250px;border:0;border-radius:12px;background:#fff}
@@ -45,27 +46,23 @@ main{max-width:1000px;margin:0 auto;padding:44px 22px 70px}
 .pay h2{margin-bottom:8px}
 .pay p{color:var(--muted);margin-bottom:18px}
 .pay-note{font-size:.9rem;margin-top:14px}
-footer{background:var(--dark);color:#f5efe8;text-align:center;padding:34px 20px}
-footer a{color:var(--yellow);text-decoration:none;font-weight:700}
-@media(max-width:720px){.summary-list,.steps{grid-template-columns:1fr}.hero h1{font-size:2rem}.nav{gap:14px}}
+footer{background:var(--footer-bg);color:var(--footer-ink);text-align:center;padding:34px 20px}
+footer a{color:var(--sun);text-decoration:none;font-weight:700}
+@media(max-width:720px){.summary-list,.steps{grid-template-columns:1fr}.hero h1{font-size:2rem}.site-nav{gap:14px}}
 </style>
 </head>
 <body>
-<header>
-<div class="header-wrap">
-<a class="logo" href="/"><span class="logo-text">Tongues Academy</span></a>
-<nav class="nav">
-<a href="/#home">Home</a>
-<a href="/#about">About</a>
-<a href="/#classes">Classes</a>
-<a href="/#faq">FAQ</a>
-<a href="/#reviews">Reviews</a>
-<a href="/#contact">Contact</a>
+<header class="site-header">
+<div class="site-header-in">
+<a class="brand" href="/" aria-label="Tongues Academy home"><span><span class="brand-name">Tongues Academy</span><span class="brand-sub">Of International Studies</span></span></a>
+<nav class="site-nav" aria-label="Main navigation">
+<a class="nav-link" href="/#classes">Classes</a>
+<a class="nav-link" href="/#levels">Ages &amp; Levels</a>
+<a class="nav-link" href="/#free-lessons">Free Lessons</a>
+<a class="nav-link" href="/#teacher">Your Teacher</a>
+<a class="btn btn-orange btn-sm" href="/booking/">Book a Free Consultation</a>
+<a class="btn btn-teal btn-sm" href="https://app.muse.ai/tonguesacademy" target="_blank" rel="noopener">Student Dashboard</a>
 </nav>
-<div class="header-actions">
-<a class="login-btn" href="/login/">Student Login</a>
-<a class="register-btn" href="/register/">Register Here</a>
-</div>
 </div>
 </header>
 <main>
