@@ -103,9 +103,9 @@ footer a{color:var(--sun);text-decoration:none;font-weight:700}
 <section class="card pay" aria-labelledby="pay-heading">
 <h2 id="pay-heading">Payment</h2>
 <p>One 8-week course &mdash; $200 flat. Secure checkout by Stripe.</p>
-<script async src="https://js.stripe.com/v3/buy-button.js"></script>
-<stripe-buy-button buy-button-id="buy_btn_1Uqg2fJDPZdDuwnCVQINF4Hy" publishable-key="pk_live_51JSs50JDPZdDuwnCRWMdItiFLJuhx7iJpCGqVI8ZKcsPLgcw5z3xKKtmITFBkvTfcr8yX0xsBMsDFyVxGgtIdd5a00Xix9XmZE"></stripe-buy-button>
-<p class="pay-note">Prefer the full checkout page? <a href="https://buy.stripe.com/00w8wQgdE4Ca5IS7xoenS08">Open secure checkout on Stripe</a>. Questions? Contact us at <a href="mailto:tonguesacademy@gmail.com">tonguesacademy@gmail.com</a>.</p>
+<script src="https://js.stripe.com/v3/"></script>
+<section class="checkout-section" aria-labelledby="checkout-heading"><h3 id="checkout-heading">Pay $200 — Secure Checkout</h3><p>Secure payment powered by Stripe.</p><div id="checkout"></div><script>(async function () { try { const stripe = Stripe('pk_live_51JSs50JDPZdDuwnCRWMdItiFLJuhx7iJpCGqVI8ZKcsPLgcw5z3xKKtmITFBkvTfcr8yX0xsBMsDFyVxGgtIdd5a00Xix9XmZE'); const response = await fetch('https://site--tongues-checkout--8sgxy722nw6j.code.run/create-checkout-session', { method: 'POST' }); const data = await response.json(); const checkout = await stripe.initEmbeddedCheckout({ clientSecret: data.clientSecret }); checkout.mount('#checkout'); } catch (err) { console.error(err); } })();</script></section>
+<!-- Payment is handled by the embedded checkout above. -->
 </section>
 </main>
 <footer>
