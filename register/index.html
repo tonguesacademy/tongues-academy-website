@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register for Classes | Tongues Academy</title>
+<meta name="description" content="Register for live online interactive group classes in Spanish, French, or ESL at Tongues Academy. 8-week course, $200 flat. Ages 5 and up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#ff7a1a;--orange-dark:#e56b00;--yellow:#ffc531;--green:#00c853;--blue:#00a8e8;--purple:#7c4dff;--pink:#ff4081;--dark:#14100d;--cream:#fff8f0;--cream-2:#fff1de;--brown:#4a2c14;--muted:#6b5a4a;--white:#ffffff;--card:#ffffff;--line:#f0e3d3;--radius:18px;--shadow:0 10px 30px rgba(74,44,20,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--brown);line-height:1.6}
+h1,h2,h3,.logo-text{font-family:'Fredoka','Nunito',sans-serif}
+header{background:var(--white);box-shadow:0 2px 18px rgba(74,44,20,.08);position:sticky;top:0;z-index:100}
+.header-wrap{max-width:1200px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-text{font-size:1.5rem;font-weight:700;color:var(--orange)}
+.nav{display:flex;gap:26px;flex-wrap:wrap}
+.nav a{color:var(--brown);text-decoration:none;font-weight:700;font-size:.98rem}
+.nav a:hover{color:var(--orange)}
+.header-actions{display:flex;gap:10px;align-items:center}
+.login-btn{color:var(--brown);text-decoration:none;font-weight:700;padding:9px 14px}
+.register-btn{background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:10px 20px;border-radius:999px}
+.register-btn:hover{background:var(--orange-dark)}
+main{max-width:1000px;margin:0 auto;padding:44px 22px 70px}
+.hero{text-align:center;margin-bottom:34px}
+.hero h1{font-size:2.6rem;line-height:1.15;color:var(--brown);margin-bottom:12px}
+.hero .motto{font-family:'Fredoka',sans-serif;font-size:1.25rem;color:var(--orange);font-weight:600;margin-bottom:14px}
+.hero p{color:var(--muted);max-width:720px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;margin-bottom:28px}
+.card h2{font-size:1.6rem;margin-bottom:14px}
+.summary-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 26px}
+.summary-list li{padding-left:26px;position:relative}
+.summary-list li::before{content:"\2713";position:absolute;left:0;color:var(--green);font-weight:800}
+.summary-list strong{color:var(--brown)}
+.price{font-size:1.25rem;font-weight:800;color:var(--orange)}
+.steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps li{counter-increment:step;background:var(--cream-2);border-radius:14px;padding:18px}
+.steps li::before{content:counter(step);display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;margin-bottom:10px}
+.steps a{color:var(--orange);font-weight:800}
+.form-frame{width:100%;height:1250px;border:0;border-radius:12px;background:#fff}
+.pay{text-align:center}
+.pay h2{margin-bottom:8px}
+.pay p{color:var(--muted);margin-bottom:18px}
+.pay-note{font-size:.9rem;margin-top:14px}
+footer{background:var(--dark);color:#f5efe8;text-align:center;padding:34px 20px}
+footer a{color:var(--yellow);text-decoration:none;font-weight:700}
+@media(max-width:720px){.summary-list,.steps{grid-template-columns:1fr}.hero h1{font-size:2rem}.nav{gap:14px}}
+</style>
+</head>
+<body>
+<header>
+<div class="header-wrap">
+<a class="logo" href="/"><span class="logo-text">Tongues Academy</span></a>
+<nav class="nav">
+<a href="/#home">Home</a>
+<a href="/#about">About</a>
+<a href="/#classes">Classes</a>
+<a href="/#faq">FAQ</a>
+<a href="/#reviews">Reviews</a>
+<a href="/#contact">Contact</a>
+</nav>
+<div class="header-actions">
+<a class="login-btn" href="/login/">Student Login</a>
+<a class="register-btn" href="/register/">Register Here</a>
+</div>
+</div>
+</header>
+<main>
+<section class="hero">
+<h1>Register for Classes</h1>
+<p class="motto">Language Learning That Unites Everyone.</p>
+<p>Join live online interactive group classes in Spanish, French, or ESL. Complete the registration form below, then pay $200 to secure your seat.</p>
+</section>
+<section class="card" aria-labelledby="summary-heading">
+<h2 id="summary-heading">Class Summary</h2>
+<ul class="summary-list">
+<li><strong>Languages:</strong> Spanish, French, and ESL</li>
+<li><strong>Format:</strong> Live online interactive group classes</li>
+<li><strong>Days:</strong> Mondays or Thursdays</li>
+<li><strong>Times:</strong> 11:00 AM&ndash;12:00 PM or 6:00&ndash;7:00 PM CT</li>
+<li><strong>Course:</strong> 8-week course, <span class="price">$200 flat</span></li>
+<li><strong>Ages:</strong> 5 and up</li>
+<li><strong>Levels:</strong> Beginner &amp; Advanced</li>
+<li><strong>Class size:</strong> Small classes &mdash; only 15 seats per class</li>
+<li><strong>First classes begin:</strong> Monday, January 25, 2027</li>
+<li><strong>Motto:</strong> &ldquo;Language Learning That Unites Everyone.&rdquo;</li>
+</ul>
+</section>
+<section class="card" aria-labelledby="how-heading">
+<h2 id="how-heading">How It Works</h2>
+<ol class="steps">
+<li>Register and pay below.</li>
+<li>Create your student account from the <a href="/login/">Student Login</a> page.</li>
+<li>Join your live class from your student dashboard.</li>
+</ol>
+</section>
+<section class="card" aria-labelledby="form-heading">
+<h2 id="form-heading">Registration Information</h2>
+<p>Please complete all required fields. If the student is under 18, please include a parent or guardian name.</p>
+<iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSe1By-N3ghZ1viVqETHk81SEYxp8xn4Jtxoc1rfoBty2ozspQ/viewform?embedded=true" title="Tongues Academy class registration form" loading="lazy">Loading&hellip;</iframe>
+<p>If the form does not load, <a href="https://docs.google.com/forms/d/e/1FAIpQLSe1By-N3ghZ1viVqETHk81SEYxp8xn4Jtxoc1rfoBty2ozspQ/viewform" target="_blank" rel="noopener">open the registration form in a new tab</a>.</p>
+</section>
+<section class="card pay" aria-labelledby="pay-heading">
+<h2 id="pay-heading">Payment</h2>
+<p>One 8-week course &mdash; $200 flat. Secure checkout by Stripe.</p>
+<script async src="https://js.stripe.com/v3/buy-button.js"></script>
+<stripe-buy-button buy-button-id="buy_btn_1Uqg2fJDPZdDuwnCVQINF4Hy" publishable-key="pk_live_51JSs50JDPZdDuwnCRWMdItiFLJuhx7iJpCGqVI8ZKcsPLgcw5z3xKKtmITFBkvTfcr8yX0xsBMsDFyVxGgtIdd5a00Xix9XmZE"></stripe-buy-button>
+<p class="pay-note">Prefer the full checkout page? <a href="https://buy.stripe.com/00w8wQgdE4Ca5IS7xoenS08">Open secure checkout on Stripe</a>. Questions? Contact us at <a href="mailto:tonguesacademy@gmail.com">tonguesacademy@gmail.com</a>.</p>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Tongues Academy &mdash; Language Learning That Unites Everyone.</p>
+<p><a href="/">Back to Home</a> &middot; <a href="/#contact">Contact</a></p>
+</footer>
+</body>
+</html>
