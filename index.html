@@ -293,7 +293,7 @@
       .tag-chip { align-self: flex-start; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; color: #fff; }
       .tag-beginner { background: var(--teal); }
       .tag-advanced { background: var(--coral); }
-      .tag-free { background: var(--sky); }
+      .tag-free { background: var(--sky); } .coming-soon-box { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 22px 22px 24px; margin-top: 26px; } .coming-soon-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 24px; } .coming-soon-list li { font-weight: 700; color: var(--ink-soft); display: flex; gap: 9px; align-items: baseline; } .coming-soon-list li::before { content: "✓"; color: var(--green); font-weight: 800; }
 
       /* ---------- inside the class collage ---------- */
       .collage { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
@@ -618,12 +618,14 @@
       <h2 id="coming-soon-heading">Coming Soon</h2>
       <p>More languages are on the way at Tongues Academy.</p>
     </div>
-    <div class="class-grid">
-      <article class="class-card"><h3>French — Coming Soon</h3></article>
-      <article class="class-card"><h3>ESL — Coming Soon</h3></article>
-      <article class="class-card"><h3>Korean — Coming Soon</h3></article>
-      <article class="class-card"><h3>German — Coming Soon</h3></article>
-      <article class="class-card"><h3>ASL — Coming Soon</h3></article>
+    <div class="coming-soon-box">
+      <ul class="coming-soon-list">
+        <li>French — Coming Soon</li>
+        <li>ESL — Coming Soon</li>
+        <li>Korean — Coming Soon</li>
+        <li>German — Coming Soon</li>
+        <li>ASL — Coming Soon</li>
+      </ul>
     </div>
     <p style="margin-top:18px;">Check back soon — or <a href="booking/">book a free consultation</a> meanwhile to find the right fit.</p>
   </div>
