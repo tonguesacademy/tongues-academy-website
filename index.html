@@ -460,6 +460,7 @@
 
     <!-- ======================= HERO ======================= -->
     <div class="hero" id="top">
+<div class="hero-bubbles" aria-hidden="true"><span>¡Hola!</span><span>Bonjour!</span><span>Hello!</span><span>¡Bienvenidos!</span><span>Welcome!</span></div>
       <div class="wrap">
         <div class="hero-in">
           <p class="motto">Language Learning That Unites Everyone.</p>
@@ -958,5 +959,34 @@
         });
       })();
     </script>
-  </body>
+  <style>
+/* Hero animation: floating language bubbles, entrance motion, button shine/glow */
+.hero{position:relative;overflow:hidden}
+.hero-bubbles{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero-bubbles span{position:absolute;display:inline-block;padding:8px 14px;border-radius:999px;background:#fff;font-weight:600;font-size:15px;box-shadow:0 6px 18px rgba(23,19,16,.12);opacity:.92;animation:heroFloat 6s ease-in-out infinite alternate;white-space:nowrap}
+.hero-bubbles span:nth-child(1){left:3%;top:14%;color:#0d9488;animation-duration:6s}
+.hero-bubbles span:nth-child(2){right:4%;top:10%;color:#e07f00;animation-duration:7.5s;animation-delay:.8s}
+.hero-bubbles span:nth-child(3){left:5%;bottom:16%;color:#ff6b4a;animation-duration:8s;animation-delay:.4s}
+.hero-bubbles span:nth-child(4){right:5%;bottom:20%;color:#f5a623;animation-duration:6.8s;animation-delay:1.2s}
+.hero-bubbles span:nth-child(5){left:2%;top:46%;color:#0d9488;animation-duration:7.2s;animation-delay:.6s}
+.hero .hero-in{position:relative;z-index:1}
+.hero .motto,.hero h1,.hero .sub,.hero .talk,.hero .hero-cta{animation:heroRise .8s cubic-bezier(.2,.7,.3,1) both}
+.hero h1{animation-delay:.12s}
+.hero .sub{animation-delay:.24s}
+.hero .talk{animation-delay:.36s}
+.hero .hero-cta{animation-delay:.48s}
+@keyframes heroRise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes heroFloat{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-14px) rotate(2deg)}}
+.hero .btn{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease;animation:heroGlow 3.2s ease-in-out infinite}
+.hero .btn:hover{transform:translateY(-2px)}
+.hero .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:heroShine 3.2s ease-in-out infinite}
+@keyframes heroShine{0%,55%{left:-80%}100%{left:130%}}
+@keyframes heroGlow{0%,100%{box-shadow:0 0 0 0 rgba(224,127,0,.35)}50%{box-shadow:0 0 0 8px rgba(224,127,0,0)}}
+@media (max-width:640px){.hero-bubbles span{font-size:12px;padding:6px 10px}.hero-bubbles span:nth-child(4),.hero-bubbles span:nth-child(5){display:none}}
+@media (prefers-reduced-motion:reduce){.hero .motto,.hero h1,.hero .sub,.hero .talk,.hero .hero-cta,.hero .btn,.hero .btn::after,.hero-bubbles span{animation:none!important}}
+</style>
+<script>
+(function(){var nums=document.querySelectorAll('.stats .num');if(!nums.length)return;var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;nums.forEach(function(el){var m=el.textContent.match(/^\s*(\d+)/);if(!m)return;var target=parseInt(m[1],10);var suffix=el.innerHTML.slice(el.innerHTML.indexOf(m[1])+m[1].length);if(reduce)return;var start=null,dur=1400;function tick(ts){if(!start)start=ts;var p=Math.min((ts-start)/dur,1);var eased=1-Math.pow(1-p,3);el.innerHTML=Math.round(target*eased)+suffix;if(p<1)requestAnimationFrame(tick);}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();requestAnimationFrame(tick);}});},{threshold:.4});io.observe(el);});})();
+</script>
+</body>
 </html>
