@@ -982,7 +982,7 @@
 .hero .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:heroShine 3.2s ease-in-out infinite}
 @keyframes heroShine{0%,55%{left:-80%}100%{left:130%}}
 @keyframes heroGlow{0%,100%{box-shadow:0 0 0 0 rgba(224,127,0,.35)}50%{box-shadow:0 0 0 8px rgba(224,127,0,0)}}
-@media (max-width:640px){.hero-bubbles span{font-size:12px;padding:6px 10px}.hero-bubbles span:nth-child(4),.hero-bubbles span:nth-child(5){display:none}}
+@media (max-width:640px){.hero-bubbles{display:none}}
 @media (prefers-reduced-motion:reduce){.hero .motto,.hero h1,.hero .sub,.hero .talk,.hero .hero-cta,.hero .btn,.hero .btn::after,.hero-bubbles span{animation:none!important}}
 </style>
 <script>
